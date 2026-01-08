@@ -1,4 +1,4 @@
-#Docker Setup 
+# Docker Setup 
 
 I'm using an M3 chip Mac, so I used the command: 
 
@@ -7,7 +7,7 @@ I'm using an M3 chip Mac, so I used the command:
 
          ```
 
-#running the container:
+# running the container:
 
          ```
          docker run -e PASSWORD=changeit \
@@ -16,7 +16,7 @@ I'm using an M3 chip Mac, so I used the command:
                 risserlin/bcb420-base-image:winter2026-arm64
          ```
 
-#Adding packages to the image:
+# Adding packages to the image:
 
 1. Create Dockerfile (plain text file) 
 * Note that for each package, make the command the way it would be installed via Rstudio
