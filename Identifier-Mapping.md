@@ -113,3 +113,63 @@ if (file.exists(cache_file)) {
   saveRDS(map, cache_file)
 }
 ```
+# Exercise 1
+
+```
+library(dplyr)
+library(data.table)
+fetch_geo_supp(gse = "GSE119732")
+counts <- fread(
+  "data/GSE119732/GSE119732_count_table_RNA_seq.txt.gz"
+)
+first_20 <- counts[1:20,]
+num_prefix <- sum(grepl("\\.", first_20$gene_id))
+num_prefix
+
+counts$version_stripped <- strip_ensembl_version(counts$gene_id)
+
+map <- getBM(
+  attributes = c("ensembl_gene_id", "hgnc_symbol"),
+  filters = "ensembl_gene_id",
+  values = counts$version_stripped,
+  mart = ensembl
+)
+map[1:10,]
+
+```
+
+#Exercise 2
+```
+library(data.table)
+library(dplyr)
+library(biomaRt)
+
+# Load file properly
+counts <- fread("data/GSE122380/GSE122380_raw_counts.txt.gz")
+
+# First column = gene IDs
+colnames(counts)[1] <- "Gene_id"
+
+# Strip versions (if any)
+strip_ensembl_version <- function(x) sub("\\..*$", "", x)
+counts$ensembl_gene_id <- strip_ensembl_version(counts$Gene_id)
+
+# Optional: check first few
+head(counts)
+ensembl <- useEnsembl(
+  biomart = "ensembl",
+  dataset = "hsapiens_gene_ensembl"
+)
+map <- getBM(
+  attributes = c("ensembl_gene_id", "hgnc_symbol"),
+  filters = "ensembl_gene_id",
+  values = counts$ensembl_gene_id,
+  mart = ensembl
+)
+
+# Merge back
+counts <- counts %>%
+  left_join(map, by = "ensembl_gene_id")
+```
+
+Raw counts matrix so colunm names differ but can adjust and use worked example 
