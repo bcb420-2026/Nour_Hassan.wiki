@@ -1,0 +1,28 @@
+Welcome to Nour Hassan's wiki!
+
+Majors: Specialization in **Bioinformatics and Computational Biology**, and Minoring in **Computer Science**
+
+Email: nour.hassan@mail.utoronto.ca
+
+{| class="wikitable"
+|+ Journal Entries
+! Journal Entry
+! Date
+|-
+| [[1.-Week-1-toy-DGE-data-activity|Toy DGE]]
+| January 8, 2026
+|-
+| [[Docker-Setup-and-installing-packages|Docker setup]]
+| January 8, 2026
+|-
+| [[ Database-Principles|Database principle]]
+| January 18, 2026
+|-
+| [[ Geo-exploration|Geo exploration]]
+| January 26, 2026
+|-
+| [[A1-Dataset-selection|Dataset selection]]
+| February 3, 2026
+|-
+
+|}
