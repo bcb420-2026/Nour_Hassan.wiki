@@ -21,7 +21,7 @@ Email: nour.hassan@mail.utoronto.ca
 | [[ Geo-exploration|Geo exploration]]
 | January 26, 2026
 |-
-| [[A1--Dataset-selection|A1 Dataset selection]]
+| [[A1:--Dataset-selection-and-Expression-analysis|A1 Journal]]
 | February 3, 2026
 |-
 | [[Identifier-mapping| Identifier mapping]]
