@@ -27,5 +27,7 @@ Email: nour.hassan@mail.utoronto.ca
 | [[Identifier-mapping| Identifier mapping]]
 | February 3, 2026
 |-
+|[[Normalization]]
+| February 7, 2026
 
 |}
