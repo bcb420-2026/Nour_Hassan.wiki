@@ -27,3 +27,35 @@ The control condition is tissue samples experiencing a normal level of oxygen (n
 * **Preparation of samples**: RPMI 2650 (SNSCC cell line) was cultured initially in normoxic conditions (37 degrees Celsisus, 5% CO2 in a humidified atmosphere) then the normoxic condition samples were exposed for an additional 24 hours to this same state while the hypoxic samples were exposed to a hypoxic chamber (Astec) with a maintained humidified atmosphere of 1% oxygen and 5% CO2 at 37 degrees celsius for 24 hours. 
 
 * **Sequencing platform**: Illumina NovaSeq 6000 and aligned hg38 reference genome. 
+
+# Identfier Mapping 
+
+Many genes are mapped to HGNC symbols already, but some still have the NCBI identifier. I will try mapping those ones as well. Since they are not an ensemble identifier, I installed the package org.Hs.eg.db package. 
+
+
+Some IDs are discontinued or lack an official symbol, so mapping is difficult will keep them unmapped. The rest were properly mapped. 
+
+# Assesing Dataset 
+
+1. Library size per sample?
+> * check CV with conditions and across samples
+> * generate barplot to visualize this 
+
+
+2. sample correlation and clustering. 
+> * generated heat map with dendogram 
+
+# Normalization 
+First filtered low expression out.
+
+## Which Normalization technique should I use?
+
+* Covariation is small 
+* distributions fairly match up 
+
+"assumption that the majority of them are not DE" -> TMM [paper] (https://pmc.ncbi.nlm.nih.gov/articles/PMC2864565/)
+
+# Differential Gene expression analysis 
+
+
+
