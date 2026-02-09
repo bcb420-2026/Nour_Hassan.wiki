@@ -54,10 +54,10 @@ First filtered low expression out.
 * Covariation is small 
 * distributions fairly match up 
 
-"assumption that the majority of them are not DE" -> TMM [paper] (https://pmc.ncbi.nlm.nih.gov/articles/PMC2864565/)
+"assumption that the majority of them are not DE" -> TMM [paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC2864565/)
 
 # Differential Gene Expression Analysis 
-Learned via in-class exercise: [https://github.com/bcb420-2026/Nour_Hassan/wiki/Differential-Expression](https://github.com/bcb420-2026/Nour_Hassan/wiki/Normalization)
+Learned via in-class exercise: [DGE](https://github.com/bcb420-2026/Nour_Hassan/wiki/Differential-Expression)
 
 DEseq2 <- matches paper for reproducibility and is more conservative than edgeR (good since I have few replicates
 
