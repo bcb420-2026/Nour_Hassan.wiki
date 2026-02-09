@@ -29,5 +29,8 @@ Email: nour.hassan@mail.utoronto.ca
 |-
 |[[Normalization]]
 | February 7, 2026
+|-
+|[[Differential-Expression | Differential Expression]]
+| February 8, 2026
 
 |}
