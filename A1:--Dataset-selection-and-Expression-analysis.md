@@ -66,4 +66,7 @@ Heatmap for clearer view of top 20
 MA plot to meet requirements. 
 
 
+# Wrap up 
+
+Added citations in apa and linked quetsions to sections 
 
