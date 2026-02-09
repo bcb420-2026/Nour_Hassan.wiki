@@ -57,7 +57,11 @@ First filtered low expression out.
 
 # Differential Gene Expression Analysis 
 
-DEseq2 <- matches paper for reproducibility and is more conservative than edgeR (good since I have few replicates 
+DEseq2 <- matches paper for reproducibility and is more conservative than edgeR (good since I have few replicates
+
+Heatmap for clearer view of top 20 
+
+MA plot to meet requirements. 
 
 
 
