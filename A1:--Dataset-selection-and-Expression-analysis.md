@@ -55,7 +55,9 @@ First filtered low expression out.
 
 "assumption that the majority of them are not DE" -> TMM [paper] (https://pmc.ncbi.nlm.nih.gov/articles/PMC2864565/)
 
-# Differential Gene expression analysis 
+# Differential Gene Expression Analysis 
+
+DEseq2 <- matches paper for reproducibility and is more conservative than edgeR (good since I have few replicates 
 
 
 
