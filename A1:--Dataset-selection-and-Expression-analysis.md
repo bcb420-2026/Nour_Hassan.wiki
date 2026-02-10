@@ -70,3 +70,4 @@ MA plot to meet requirements.
 
 Added citations in apa and linked quetsions to sections 
 
+Need to modify MA plot -> make it more publication ready and add reference
