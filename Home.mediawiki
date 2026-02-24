@@ -33,7 +33,7 @@ Email: nour.hassan@mail.utoronto.ca
 |[[Differential-Expression | Differential Expression]]
 | February 8, 2026
 |-
-|[[KEGG]] | KEGG
+|[[KEGG | KEGG]]
 | February 24, 2026
 
 |}
