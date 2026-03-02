@@ -35,5 +35,7 @@ Email: nour.hassan@mail.utoronto.ca
 |-
 |[[KEGG | KEGG]]
 | February 24, 2026
-
+|-
+| [[G-profiler-Exercise | G-profiler Exercise]]
+| March 2, 2026
 |}
