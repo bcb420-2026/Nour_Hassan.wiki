@@ -38,4 +38,7 @@ Email: nour.hassan@mail.utoronto.ca
 |-
 | [[G-profiler-Exercise | G-profiler Exercise]]
 | March 2, 2026
+|-
+| [[GSEA-Exercise | GSEA Exercise]]
+| March 3, 2026
 |}
