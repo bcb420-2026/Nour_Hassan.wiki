@@ -20,7 +20,8 @@ Top gene: PROCR
 
 ## Mesenchymal 
 
-<img width="2216" height="578" alt="image" src="https://github.com/user-attachments/assets/6ca04fba-a464-42ac-ac2e-020dcef06472" />
+<img width="2322" height="586" alt="image" src="https://github.com/user-attachments/assets/db23755f-5d69-4890-a123-28d73cf7b497" />
+
 
 leading edge: 85 genes 
 
