@@ -33,10 +33,17 @@ rnk <- res_tbl %>%
 write.table(rnk, 
             file = "hypoxia_vs_normoxia.rnk",
             sep = "\t",
-            row.names = FALSE,
+            row.names = FALSE,  
             col.names = FALSE,
             quote = FALSE)
 ```
+
+Having trouble with March 2nd, 2026 geneset from bader lab will pivot to sept 1., 2025. 
+ 
+Using wald statistic becuase -> https://www.biostars.org/p/9608060/#:~:text=In%20general%2C%20P%2Dvalues%20are,value*sign(log2FolcChage)%20.
+
+Arranged map to work well for figures.
+
 
 
 
