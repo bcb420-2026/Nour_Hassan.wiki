@@ -41,4 +41,7 @@ Email: nour.hassan@mail.utoronto.ca
 |-
 | [[GSEA-Exercise | GSEA Exercise]]
 | March 3, 2026
+|-
+|[[A2-Journal | A2 Journal]]
+| March 5, 2026
 |}
